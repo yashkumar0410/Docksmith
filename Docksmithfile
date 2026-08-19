@@ -1,0 +1,6 @@
+FROM alpine:latest
+WORKDIR /app
+ENV MY_VAR=hello
+COPY . /app
+RUN touch /app/test.txt
+CMD ["/bin/sh"]
